@@ -80,6 +80,8 @@ export GOBIN=$HOME/go/bin
 # git commit, kubectl edit, crontab -e, lazygit/k9s `e` open nvim
 export EDITOR=nvim
 export VISUAL=nvim
+# Opt out of tools' anonymous usage stats (agento11y honours it)
+export DO_NOT_TRACK=1
 
 # Bitwarden SSH agent, when it is running: else ssh keeps the system agent's
 # socket, rather than failing with "Permission denied (publickey)"
