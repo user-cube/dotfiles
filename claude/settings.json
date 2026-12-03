@@ -116,13 +116,20 @@
   },
   "enabledPlugins": {
     "i-have-adhd@i-have-adhd": true,
-    "gopls-lsp@claude-plugins-official": true
+    "gopls-lsp@claude-plugins-official": true,
+    "agento11y-claude-code@agento11y": true
   },
   "extraKnownMarketplaces": {
     "i-have-adhd": {
       "source": {
         "source": "github",
         "repo": "ayghri/i-have-adhd"
+      }
+    },
+    "agento11y": {
+      "source": {
+        "source": "github",
+        "repo": "grafana/agento11y"
       }
     }
   },
